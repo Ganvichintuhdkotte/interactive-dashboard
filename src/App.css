@@ -1,38 +1,66 @@
-.App {
+.app {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  padding: 20px;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  transition: 0.3s ease;
+  background-color: #f4f4f4;
+  color: #000;
+}
+
+.dark {
+  background-color: #121212;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.task-form input {
+  padding: 8px;
+  width: 200px;
+  margin-right: 10px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.task-form button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.task-item {
+  margin: 10px auto;
+  padding: 10px;
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+  background: #ffffff;
+  border-radius: 5px;
+}
+
+.dark .task-item {
+  background: #333;
+}
+
+.task-item span {
+  cursor: pointer;
+}
+
+.completed span {
+  text-decoration: line-through;
+  color: green;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  cursor: pointer;
+}
+
+.theme-btn {
+  margin-bottom: 20px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.summary {
+  margin-top: 20px;
+  font-weight: bold;
 }
